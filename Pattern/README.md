@@ -1,0 +1,69 @@
+A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+## Array
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0485-max-consecutive-ones) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
+<!---LeetCode Topics End-->
