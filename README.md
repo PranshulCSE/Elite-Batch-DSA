@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
+| [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
