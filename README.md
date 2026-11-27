@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0485-max-consecutive-ones) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Dynamic Programming
@@ -76,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
+## Matrix
+|  |
+| ------- |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
 <!---LeetCode Topics End-->
