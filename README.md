@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0485-max-consecutive-ones) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0190-reverse-bits) |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,16 +50,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -79,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Greedy
 |  |
@@ -93,4 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0013-roman-to-integer) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
