@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0443-string-compression](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0013-roman-to-integer) |
 | [0383-ransom-note](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0383-ransom-note) |
+| [0443-string-compression](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
 ## Bucket Sort
 |  |
