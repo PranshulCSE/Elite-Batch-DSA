@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0013-roman-to-integer) |
+| [0038-count-and-say](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0038-count-and-say) |
 | [0383-ransom-note](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
