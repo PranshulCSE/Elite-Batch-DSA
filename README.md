@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0485-max-consecutive-ones) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1672-richest-customer-wealth](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [1672-richest-customer-wealth](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1672-richest-customer-wealth) |
 ## String
 |  |
 | ------- |
