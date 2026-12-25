@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0344-reverse-string) |
