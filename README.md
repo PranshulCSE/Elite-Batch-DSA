@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0268-missing-number) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0013-roman-to-integer) |
 | [0038-count-and-say](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0038-count-and-say) |
+| [0076-minimum-window-substring](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0076-minimum-window-substring) |
 | [0344-reverse-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0392-is-subsequence) |
@@ -170,5 +172,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
