@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0485-max-consecutive-ones) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1672-richest-customer-wealth](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1672-richest-customer-wealth) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0567-permutation-in-string) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Queue
 |  |
 | ------- |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0239-sliding-window-maximum) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
