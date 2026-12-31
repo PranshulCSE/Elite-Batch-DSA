@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0567-permutation-in-string) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0844-backspace-string-compare) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1768-merge-strings-alternately) |
 ## Bucket Sort
 |  |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/0567-permutation-in-string) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PranshulCSE/Elite-Batch-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Queue
 |  |
